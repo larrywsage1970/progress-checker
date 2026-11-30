@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T05:18:28.944Z",
+  "updatedAt": "2026-11-30T17:52:22.285Z",
   "students": [
     {
       "name": "Avery",
@@ -638,6 +638,12 @@
               "missing": true
             },
             {
+              "name": "4.1-4.2 quiz",
+              "dueDate": "Nov 18",
+              "score": "S · /8",
+              "missing": false
+            },
+            {
               "name": "periodic trend graphing project",
               "dueDate": "Nov 13",
               "score": "S · 0/8 (0%) · L M Late Missing",
@@ -739,7 +745,7 @@
           "name": "ENGLISH 10",
           "teacher": null,
           "teacherEmail": "st_ewalkinshaw@smfcsd.org",
-          "grade": "56.81 - F",
+          "grade": "50.12 - F",
           "assignments": [
             {
               "name": "Final Draft",
@@ -754,10 +760,10 @@
               "missing": false
             },
             {
-              "name": "Outline",
+              "name": "Outline May submit until EOD 11/30",
               "dueDate": "Nov 23",
-              "score": "FOR · /50",
-              "missing": false
+              "score": "FOR · 0/50 (0%) · L M Late Missing",
+              "missing": true
             },
             {
               "name": "Research for Agumentative Essay",
@@ -774,7 +780,7 @@
             {
               "name": "Epilogue: American Embassy",
               "dueDate": "Nov 12",
-              "score": "SUM · /20",
+              "score": "SUM · 12/20 (60%)",
               "missing": false
             },
             {
