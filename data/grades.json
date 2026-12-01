@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:52:22.285Z",
+  "updatedAt": "2026-12-01T08:11:57.841Z",
   "students": [
     {
       "name": "Avery",
@@ -70,8 +70,20 @@
           "name": "ALGEBRA 1 WIN",
           "teacher": null,
           "teacherEmail": "st_ecanepa@smfcsd.org",
-          "grade": "93.02 - A",
+          "grade": "93.18 - A",
           "assignments": [
+            {
+              "name": "DAILY GRADE",
+              "dueDate": "Nov 30",
+              "score": "2/2 (100%)",
+              "missing": false
+            },
+            {
+              "name": "DAILY GRADE",
+              "dueDate": "Nov 27",
+              "score": "/2",
+              "missing": false
+            },
             {
               "name": "Solving Systems Google Form",
               "dueDate": "Nov 20",
@@ -296,12 +308,12 @@
           "name": "ENGLISH 9 ENRICHED",
           "teacher": null,
           "teacherEmail": null,
-          "grade": "82.88 - B",
+          "grade": "84.06 - B",
           "assignments": [
             {
               "name": "Essay Outline",
               "dueDate": "Nov 24",
-              "score": "For* · /25",
+              "score": "For* · 25/25 (100%)",
               "missing": false
             },
             {
@@ -745,7 +757,7 @@
           "name": "ENGLISH 10",
           "teacher": null,
           "teacherEmail": "st_ewalkinshaw@smfcsd.org",
-          "grade": "50.12 - F",
+          "grade": "46.74 - F",
           "assignments": [
             {
               "name": "Final Draft",
@@ -766,9 +778,9 @@
               "missing": true
             },
             {
-              "name": "Research for Agumentative Essay",
+              "name": "Research for Agumentative Essay May submit until 11/24, as of 11/30, never submitted",
               "dueDate": "Nov 20",
-              "score": "FOR · /30",
+              "score": "FOR · 0/30 (0%)",
               "missing": false
             },
             {
@@ -978,12 +990,12 @@
           "name": "GERMAN 1",
           "teacher": null,
           "teacherEmail": "st_jstanek@smfcsd.org",
-          "grade": "55.00 - F",
+          "grade": "55.37 - F",
           "assignments": [
             {
               "name": "Small Bonus Opps Throughout the Quarter",
               "dueDate": "Dec 17",
-              "score": "1.5/0",
+              "score": "3/0",
               "missing": false
             },
             {
