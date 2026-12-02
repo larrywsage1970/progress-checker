@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:11:57.841Z",
+  "updatedAt": "2026-12-02T06:22:59.965Z",
   "students": [
     {
       "name": "Avery",
@@ -8,8 +8,14 @@
           "name": "ALGEBRA 1 ENRICHED",
           "teacher": null,
           "teacherEmail": "ST_AOKEEFE@SMFCSD.ORG",
-          "grade": "74.79 - C",
+          "grade": "72.88 - C",
           "assignments": [
+            {
+              "name": "?? Edpuzzle - Alg Edpuzzle - Week 14 - Solving ...",
+              "dueDate": "Nov 24",
+              "score": "EP · 5/5 (100%)",
+              "missing": false
+            },
             {
               "name": "???? Alg DeltaMath - Week 13b - Graphing Systems",
               "dueDate": "Nov 13",
@@ -70,7 +76,7 @@
           "name": "ALGEBRA 1 WIN",
           "teacher": null,
           "teacherEmail": "st_ecanepa@smfcsd.org",
-          "grade": "93.18 - A",
+          "grade": "93.75 - A",
           "assignments": [
             {
               "name": "DAILY GRADE",
@@ -80,8 +86,20 @@
             },
             {
               "name": "DAILY GRADE",
-              "dueDate": "Nov 27",
-              "score": "/2",
+              "dueDate": "Nov 24",
+              "score": "2/2 (100%)",
+              "missing": false
+            },
+            {
+              "name": "DAILY GRADE",
+              "dueDate": "Nov 23",
+              "score": "2/2 (100%)",
+              "missing": false
+            },
+            {
+              "name": "DAILY GRADE",
+              "dueDate": "Nov 20",
+              "score": "2/2 (100%)",
               "missing": false
             },
             {
@@ -99,7 +117,7 @@
             {
               "name": "DAILY GRADE",
               "dueDate": "Nov 13",
-              "score": "/2",
+              "score": "2/2 (100%)",
               "missing": false
             },
             {
@@ -230,6 +248,12 @@
           "teacherEmail": "st_sparker@smfcsd.org",
           "grade": "90.40 - A",
           "assignments": [
+            {
+              "name": "Self Starter 11/30-12/4",
+              "dueDate": "Dec 4",
+              "score": "CW · /25",
+              "missing": false
+            },
             {
               "name": "11/16 - 11/20 (20)",
               "dueDate": "Nov 23",
@@ -510,8 +534,20 @@
           "name": "WORLD HISTORY",
           "teacher": null,
           "teacherEmail": "st_brewer@smfcsd.org",
-          "grade": "70.00 - C",
+          "grade": "71.15 - C",
           "assignments": [
+            {
+              "name": "Interactive Gallery: European Powers and the Ot...",
+              "dueDate": "Nov 30",
+              "score": "H · 3/3 (100%)",
+              "missing": false
+            },
+            {
+              "name": "Interactive Gallery: The Suez Canal",
+              "dueDate": "Nov 30",
+              "score": "H · 3/3 (100%)",
+              "missing": false
+            },
             {
               "name": "6.3 Europe and the Muslim World",
               "dueDate": "Nov 24",
@@ -521,8 +557,8 @@
             {
               "name": "Interactive Gallery: Technology Advances Imperi...",
               "dueDate": "Nov 23",
-              "score": "H · 0/3 (0%) · M Missing",
-              "missing": true
+              "score": "H · 0/3 (0%)",
+              "missing": false
             },
             {
               "name": "TEST Unit 4 Industrialization",
@@ -641,7 +677,7 @@
           "name": "CHEMISTRY",
           "teacher": null,
           "teacherEmail": "st_ePeterre@smfcsd.org",
-          "grade": "62.98 - D",
+          "grade": "51.62 - F",
           "assignments": [
             {
               "name": "4.1-1.2 review",
@@ -652,8 +688,8 @@
             {
               "name": "4.1-4.2 quiz",
               "dueDate": "Nov 18",
-              "score": "S · /8",
-              "missing": false
+              "score": "S · 0/8 (0%) · M Missing",
+              "missing": true
             },
             {
               "name": "periodic trend graphing project",
@@ -990,7 +1026,7 @@
           "name": "GERMAN 1",
           "teacher": null,
           "teacherEmail": "st_jstanek@smfcsd.org",
-          "grade": "55.37 - F",
+          "grade": "61.34 - D",
           "assignments": [
             {
               "name": "Small Bonus Opps Throughout the Quarter",
@@ -1031,8 +1067,8 @@
             {
               "name": "Edpuzzle - Wer war St. Martin - Vom römischen S...",
               "dueDate": "Nov 10",
-              "score": "0/15 (0%) · M Missing",
-              "missing": true
+              "score": "6.1/15 (40.67%) · L Late",
+              "missing": false
             },
             {
               "name": "Edpuzzle - Neu in Berlin",
@@ -1047,10 +1083,10 @@
               "missing": true
             },
             {
-              "name": "Blooket HW - Useful German Phrases",
+              "name": "Blooket HW - Useful German Phrases Late -5",
               "dueDate": "Nov 1",
-              "score": "0/22 (0%) · M Missing",
-              "missing": true
+              "score": "18/22 (81.82%) · L Late",
+              "missing": false
             },
             {
               "name": "Halloween Kaertchen",
