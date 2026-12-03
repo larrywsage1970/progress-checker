@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T06:22:59.965Z",
+  "updatedAt": "2026-12-03T10:52:30.099Z",
   "students": [
     {
       "name": "Avery",
@@ -934,25 +934,31 @@
           "name": "GEOMETRY",
           "teacher": null,
           "teacherEmail": "st_dlarlham@smfcsd.org",
-          "grade": "75.45 - C",
+          "grade": "69.17 - D",
           "assignments": [
+            {
+              "name": "HWQ5.4",
+              "dueDate": "Dec 2",
+              "score": "FORM · /100",
+              "missing": false
+            },
             {
               "name": "IXLF1",
               "dueDate": "Nov 30",
-              "score": "FORM · /80",
-              "missing": false
+              "score": "FORM · 0/80 (0%) · M Missing",
+              "missing": true
             },
             {
               "name": "IXLF2",
               "dueDate": "Nov 30",
-              "score": "FORM · /80",
-              "missing": false
+              "score": "FORM · 0/80 (0%) · M Missing",
+              "missing": true
             },
             {
               "name": "IXLF3",
               "dueDate": "Nov 30",
-              "score": "FORM · /80",
-              "missing": false
+              "score": "FORM · 0/80 (0%) · M Missing",
+              "missing": true
             },
             {
               "name": "HWQ5.2",
