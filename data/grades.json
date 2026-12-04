@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:52:30.099Z",
+  "updatedAt": "2026-12-04T07:28:19.983Z",
   "students": [
     {
       "name": "Avery",
@@ -76,8 +76,20 @@
           "name": "ALGEBRA 1 WIN",
           "teacher": null,
           "teacherEmail": "st_ecanepa@smfcsd.org",
-          "grade": "93.75 - A",
+          "grade": "94.00 - A",
           "assignments": [
+            {
+              "name": "DAILY GRADE",
+              "dueDate": "Dec 2",
+              "score": "2/2 (100%)",
+              "missing": false
+            },
+            {
+              "name": "DAILY GRADE",
+              "dueDate": "Dec 1",
+              "score": "2/2 (100%)",
+              "missing": false
+            },
             {
               "name": "DAILY GRADE",
               "dueDate": "Nov 30",
@@ -436,8 +448,26 @@
           "name": "PHYSICAL SCIENCE",
           "teacher": null,
           "teacherEmail": "st_ePeterre@smfcsd.org",
-          "grade": "85.43 - B",
+          "grade": "77.24 - C",
           "assignments": [
+            {
+              "name": "unit 4 quiz",
+              "dueDate": "Nov 24",
+              "score": "F · 17/30 (56.67%)",
+              "missing": false
+            },
+            {
+              "name": "atoms and the periodic table task cards",
+              "dueDate": "Nov 24",
+              "score": "F · 0/10 (0%) · L M Late Missing",
+              "missing": true
+            },
+            {
+              "name": "unit 4 study guide",
+              "dueDate": "Nov 24",
+              "score": "F · 0/20 (0%) · L M Late Missing",
+              "missing": true
+            },
             {
               "name": "4.1b checkpoint",
               "dueDate": "Nov 18",
@@ -447,13 +477,13 @@
             {
               "name": "4.1 checkpoint",
               "dueDate": "Nov 16",
-              "score": "F · /10",
+              "score": "F · /10 · E Excluded",
               "missing": false
             },
             {
               "name": "periodic table scavenger hunt",
               "dueDate": "Nov 13",
-              "score": "F · /10",
+              "score": "F · 10/10 (100%)",
               "missing": false
             },
             {
@@ -686,6 +716,12 @@
               "missing": true
             },
             {
+              "name": "careers in chemistry project",
+              "dueDate": "Nov 24",
+              "score": "F · /8",
+              "missing": false
+            },
+            {
               "name": "4.1-4.2 quiz",
               "dueDate": "Nov 18",
               "score": "S · 0/8 (0%) · M Missing",
@@ -810,8 +846,8 @@
             {
               "name": "Outline May submit until EOD 11/30",
               "dueDate": "Nov 23",
-              "score": "FOR · 0/50 (0%) · L M Late Missing",
-              "missing": true
+              "score": "FOR · 0/50 (0%) · L Late",
+              "missing": false
             },
             {
               "name": "Research for Agumentative Essay May submit until 11/24, as of 11/30, never submitted",
