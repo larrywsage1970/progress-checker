@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:28:19.983Z",
+  "updatedAt": "2026-12-04T17:34:42.574Z",
   "students": [
     {
       "name": "Avery",
@@ -76,8 +76,14 @@
           "name": "ALGEBRA 1 WIN",
           "teacher": null,
           "teacherEmail": "st_ecanepa@smfcsd.org",
-          "grade": "94.00 - A",
+          "grade": "94.12 - A",
           "assignments": [
+            {
+              "name": "DAILY GRADE",
+              "dueDate": "Dec 3",
+              "score": "2/2 (100%)",
+              "missing": false
+            },
             {
               "name": "DAILY GRADE",
               "dueDate": "Dec 2",
@@ -707,8 +713,20 @@
           "name": "CHEMISTRY",
           "teacher": null,
           "teacherEmail": "st_ePeterre@smfcsd.org",
-          "grade": "51.62 - F",
+          "grade": "51.67 - F",
           "assignments": [
+            {
+              "name": "marker bonus",
+              "dueDate": "Dec 7",
+              "score": "F · /0",
+              "missing": false
+            },
+            {
+              "name": "group whiteboard assignment",
+              "dueDate": "Dec 4",
+              "score": "F · 1/1 (100%)",
+              "missing": false
+            },
             {
               "name": "4.1-1.2 review",
               "dueDate": "Nov 25",
@@ -831,6 +849,12 @@
           "teacherEmail": "st_ewalkinshaw@smfcsd.org",
           "grade": "46.74 - F",
           "assignments": [
+            {
+              "name": "Summative Assessment",
+              "dueDate": "Dec 17",
+              "score": "SUM · /20",
+              "missing": false
+            },
             {
               "name": "Final Draft",
               "dueDate": "Dec 10",
@@ -1068,13 +1092,19 @@
           "name": "GERMAN 1",
           "teacher": null,
           "teacherEmail": "st_jstanek@smfcsd.org",
-          "grade": "61.34 - D",
+          "grade": "59.86 - F",
           "assignments": [
             {
               "name": "Small Bonus Opps Throughout the Quarter",
               "dueDate": "Dec 17",
               "score": "3/0",
               "missing": false
+            },
+            {
+              "name": "Edpuzzle - Morgen kommt der Nikolaus - für Kind...",
+              "dueDate": "Dec 3",
+              "score": "0/10 (0%) · M Missing",
+              "missing": true
             },
             {
               "name": "ein Dankesbrief - Thank-you card",
