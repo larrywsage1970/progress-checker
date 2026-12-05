@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:34:42.574Z",
+  "updatedAt": "2026-12-05T00:24:05.958Z",
   "students": [
     {
       "name": "Avery",
@@ -454,8 +454,14 @@
           "name": "PHYSICAL SCIENCE",
           "teacher": null,
           "teacherEmail": "st_ePeterre@smfcsd.org",
-          "grade": "77.24 - C",
+          "grade": "77.61 - C",
           "assignments": [
+            {
+              "name": "5.2 checkpoint bohr models",
+              "dueDate": "Dec 4",
+              "score": "F · 10/10 (100%)",
+              "missing": false
+            },
             {
               "name": "unit 4 quiz",
               "dueDate": "Nov 24",
@@ -570,7 +576,7 @@
           "name": "WORLD HISTORY",
           "teacher": null,
           "teacherEmail": "st_brewer@smfcsd.org",
-          "grade": "71.15 - C",
+          "grade": "65.29 - D",
           "assignments": [
             {
               "name": "Interactive Gallery: European Powers and the Ot...",
@@ -594,6 +600,12 @@
               "name": "Interactive Gallery: Technology Advances Imperi...",
               "dueDate": "Nov 23",
               "score": "H · 0/3 (0%)",
+              "missing": false
+            },
+            {
+              "name": "Imperialism in Africa",
+              "dueDate": "Nov 20",
+              "score": "F · 0/14 (0%)",
               "missing": false
             },
             {
@@ -718,7 +730,7 @@
             {
               "name": "marker bonus",
               "dueDate": "Dec 7",
-              "score": "F · /0",
+              "score": "F · 0/0",
               "missing": false
             },
             {
