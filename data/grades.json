@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:24:05.958Z",
+  "updatedAt": "2026-12-07T05:21:39.909Z",
   "students": [
     {
       "name": "Avery",
@@ -1006,12 +1006,24 @@
           "name": "GEOMETRY",
           "teacher": null,
           "teacherEmail": "st_dlarlham@smfcsd.org",
-          "grade": "69.17 - D",
+          "grade": "73.06 - C",
           "assignments": [
+            {
+              "name": "CH5 NOTE PACKET",
+              "dueDate": "Dec 4",
+              "score": "FORM · 90/100 (90%) · W Weight: 3",
+              "missing": false
+            },
+            {
+              "name": "HWQ5.5/5.6",
+              "dueDate": "Dec 4",
+              "score": "FORM · 73/100 (73%)",
+              "missing": false
+            },
             {
               "name": "HWQ5.4",
               "dueDate": "Dec 2",
-              "score": "FORM · /100",
+              "score": "FORM · 50/100 (50%)",
               "missing": false
             },
             {
@@ -1238,12 +1250,36 @@
           "name": "PERSONAL WELLNESS",
           "teacher": null,
           "teacherEmail": "st_mbaker@smfcsd.org",
-          "grade": "87.29 - B",
+          "grade": "83.24 - B",
           "assignments": [
+            {
+              "name": "Genetic Disorders and Birth Defects",
+              "dueDate": "Dec 5",
+              "score": "CL · 20/20 (100%)",
+              "missing": false
+            },
+            {
+              "name": "Drugs/Alcohol: What's the Risk?",
+              "dueDate": "Dec 5",
+              "score": "CL · 5/10 (50%)",
+              "missing": false
+            },
+            {
+              "name": "STIs/STDs",
+              "dueDate": "Dec 2",
+              "score": "CL · 9/10 (90%)",
+              "missing": false
+            },
             {
               "name": "Drugs/Alcohol Notes",
               "dueDate": "Nov 16",
               "score": "CL · 10/10 (100%)",
+              "missing": false
+            },
+            {
+              "name": "Family Types",
+              "dueDate": "Nov 6",
+              "score": "CL · 7/15 (46.67%)",
               "missing": false
             },
             {
