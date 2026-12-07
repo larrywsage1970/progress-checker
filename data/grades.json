@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T05:21:39.909Z",
+  "updatedAt": "2026-12-07T18:04:53.359Z",
   "students": [
     {
       "name": "Avery",
@@ -8,12 +8,24 @@
           "name": "ALGEBRA 1 ENRICHED",
           "teacher": null,
           "teacherEmail": "ST_AOKEEFE@SMFCSD.ORG",
-          "grade": "72.88 - C",
+          "grade": "69.97 - D",
           "assignments": [
             {
               "name": "?? Edpuzzle - Alg Edpuzzle - Week 14 - Solving ...",
               "dueDate": "Nov 24",
               "score": "EP · 5/5 (100%)",
+              "missing": false
+            },
+            {
+              "name": "?? Alg DeltaMath - Week 14a - Solving Linear Sy...",
+              "dueDate": "Nov 24",
+              "score": "DM · 12.2/20 (61%)",
+              "missing": false
+            },
+            {
+              "name": "?? Alg DeltaMath - Week 14b - Solving Linear Sy...",
+              "dueDate": "Nov 24",
+              "score": "DM · 5/10 (50%)",
               "missing": false
             },
             {
@@ -264,12 +276,12 @@
           "name": "AMER SIGN LANGUAGE 1",
           "teacher": null,
           "teacherEmail": "st_sparker@smfcsd.org",
-          "grade": "90.40 - A",
+          "grade": "91.00 - A",
           "assignments": [
             {
               "name": "Self Starter 11/30-12/4",
               "dueDate": "Dec 4",
-              "score": "CW · /25",
+              "score": "CW · 25/25 (100%)",
               "missing": false
             },
             {
@@ -352,6 +364,12 @@
           "teacherEmail": null,
           "grade": "84.06 - B",
           "assignments": [
+            {
+              "name": "Argumentative Essay",
+              "dueDate": "Dec 3",
+              "score": "Sum* · /27",
+              "missing": false
+            },
             {
               "name": "Essay Outline",
               "dueDate": "Nov 24",
@@ -725,12 +743,18 @@
           "name": "CHEMISTRY",
           "teacher": null,
           "teacherEmail": "st_ePeterre@smfcsd.org",
-          "grade": "51.67 - F",
+          "grade": "51.70 - F",
           "assignments": [
             {
               "name": "marker bonus",
               "dueDate": "Dec 7",
               "score": "F · 0/0",
+              "missing": false
+            },
+            {
+              "name": "5.2a",
+              "dueDate": "Dec 7",
+              "score": "F · 1/1 (100%)",
               "missing": false
             },
             {
@@ -871,6 +895,12 @@
               "name": "Final Draft",
               "dueDate": "Dec 10",
               "score": "SUM · /100",
+              "missing": false
+            },
+            {
+              "name": "Peer Review Returned",
+              "dueDate": "Dec 10",
+              "score": "FOR · /20",
               "missing": false
             },
             {
@@ -1116,7 +1146,7 @@
           "name": "GERMAN 1",
           "teacher": null,
           "teacherEmail": "st_jstanek@smfcsd.org",
-          "grade": "59.86 - F",
+          "grade": "60.58 - D",
           "assignments": [
             {
               "name": "Small Bonus Opps Throughout the Quarter",
@@ -1127,8 +1157,8 @@
             {
               "name": "Edpuzzle - Morgen kommt der Nikolaus - für Kind...",
               "dueDate": "Dec 3",
-              "score": "0/10 (0%) · M Missing",
-              "missing": true
+              "score": "3/10 (30%) · L Late",
+              "missing": false
             },
             {
               "name": "ein Dankesbrief - Thank-you card",
