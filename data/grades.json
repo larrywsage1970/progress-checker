@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:57:33.952Z",
+  "updatedAt": "2026-12-08T17:34:17.397Z",
   "students": [
     {
       "name": "Avery",
@@ -278,6 +278,12 @@
           "teacherEmail": "st_sparker@smfcsd.org",
           "grade": "91.00 - A",
           "assignments": [
+            {
+              "name": "Christmas Caroling",
+              "dueDate": "Dec 11",
+              "score": "PT · /0",
+              "missing": false
+            },
             {
               "name": "Self Starter 11/30-12/4",
               "dueDate": "Dec 4",
@@ -743,8 +749,14 @@
           "name": "CHEMISTRY",
           "teacher": null,
           "teacherEmail": "st_ePeterre@smfcsd.org",
-          "grade": "51.70 - F",
+          "grade": "51.74 - F",
           "assignments": [
+            {
+              "name": "5.2b",
+              "dueDate": "Dec 8",
+              "score": "F · 1/1 (100%)",
+              "missing": false
+            },
             {
               "name": "marker bonus",
               "dueDate": "Dec 7",
@@ -772,7 +784,7 @@
             {
               "name": "careers in chemistry project",
               "dueDate": "Nov 24",
-              "score": "F · /8",
+              "score": "S · /8",
               "missing": false
             },
             {
@@ -883,7 +895,7 @@
           "name": "ENGLISH 10",
           "teacher": null,
           "teacherEmail": "st_ewalkinshaw@smfcsd.org",
-          "grade": "46.74 - F",
+          "grade": "46.87 - F",
           "assignments": [
             {
               "name": "Summative Assessment",
@@ -904,9 +916,9 @@
               "missing": false
             },
             {
-              "name": "Rough Draft",
+              "name": "Rough Draft Please read the comments made in the rough draft thoroughly before moving onto the final draft",
               "dueDate": "Dec 7",
-              "score": "FOR · /50",
+              "score": "FOR · 24/50 (48%)",
               "missing": false
             },
             {
@@ -1146,7 +1158,7 @@
           "name": "GERMAN 1",
           "teacher": null,
           "teacherEmail": "st_jstanek@smfcsd.org",
-          "grade": "61.51 - D",
+          "grade": "62.74 - D",
           "assignments": [
             {
               "name": "Small Bonus Opps Throughout the Quarter",
@@ -1227,10 +1239,10 @@
               "missing": false
             },
             {
-              "name": "Edpuzzle - Genders of German Nouns: Tips, Trick...",
+              "name": "Edpuzzle - Genders of German Nouns: Tips, Trick... Please remember to manually re-submit Edpuzzles that are completed after their deadline so that they show up in my to-review list.",
               "dueDate": "Oct 29",
-              "score": "0/12 (0%) · M Missing",
-              "missing": true
+              "score": "5.22/12 (43.5%) · L Late",
+              "missing": false
             },
             {
               "name": "Coloring Packet",
