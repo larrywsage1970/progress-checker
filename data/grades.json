@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:04:53.359Z",
+  "updatedAt": "2026-12-08T05:57:33.952Z",
   "students": [
     {
       "name": "Avery",
@@ -1146,12 +1146,18 @@
           "name": "GERMAN 1",
           "teacher": null,
           "teacherEmail": "st_jstanek@smfcsd.org",
-          "grade": "60.58 - D",
+          "grade": "61.51 - D",
           "assignments": [
             {
               "name": "Small Bonus Opps Throughout the Quarter",
               "dueDate": "Dec 17",
               "score": "3/0",
+              "missing": false
+            },
+            {
+              "name": "der Nikolausstiefel (coloring)",
+              "dueDate": "Dec 7",
+              "score": "10/10 (100%)",
               "missing": false
             },
             {
