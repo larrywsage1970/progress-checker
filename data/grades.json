@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:05:15.156Z",
+  "updatedAt": "2026-12-09T19:45:17.560Z",
   "students": [
     {
       "name": "Avery",
@@ -279,9 +279,33 @@
           "grade": "91.00 - A",
           "assignments": [
             {
+              "name": "Summative Assessment Midterm",
+              "dueDate": "Dec 17",
+              "score": "SA · /70",
+              "missing": false
+            },
+            {
               "name": "Christmas Caroling",
               "dueDate": "Dec 11",
               "score": "PT · /0",
+              "missing": false
+            },
+            {
+              "name": "Self Starter 12/7-12/11",
+              "dueDate": "Dec 11",
+              "score": "CW · /25",
+              "missing": false
+            },
+            {
+              "name": "Self Starter 12/7-12/11 (20)",
+              "dueDate": "Dec 11",
+              "score": "CW · /20",
+              "missing": false
+            },
+            {
+              "name": "Self Starter 12/7 - 12/11 (15)",
+              "dueDate": "Dec 11",
+              "score": "CW · /15",
               "missing": false
             },
             {
@@ -749,7 +773,7 @@
           "name": "CHEMISTRY",
           "teacher": null,
           "teacherEmail": "st_ePeterre@smfcsd.org",
-          "grade": "51.74 - F",
+          "grade": "43.87 - F",
           "assignments": [
             {
               "name": "5.2b",
@@ -784,8 +808,8 @@
             {
               "name": "careers in chemistry project",
               "dueDate": "Nov 24",
-              "score": "S · /8",
-              "missing": false
+              "score": "S · 0/8 (0%) · L M Late Missing",
+              "missing": true
             },
             {
               "name": "4.1-4.2 quiz",
@@ -900,7 +924,7 @@
             {
               "name": "Summative Assessment",
               "dueDate": "Dec 17",
-              "score": "SUM · /20",
+              "score": "SUM · /34",
               "missing": false
             },
             {
@@ -1048,8 +1072,14 @@
           "name": "GEOMETRY",
           "teacher": null,
           "teacherEmail": "st_dlarlham@smfcsd.org",
-          "grade": "73.06 - C",
+          "grade": "70.28 - C",
           "assignments": [
+            {
+              "name": "TEST CH. 5",
+              "dueDate": "Dec 8",
+              "score": "SUMM · 74/100 (74%)",
+              "missing": false
+            },
             {
               "name": "CH5 NOTE PACKET",
               "dueDate": "Dec 4",
